@@ -1,5 +1,16 @@
 (function(){
 "use strict";
+/* ---------- WHOP LINKS: paste each product's own Whop link here (leave "" to use the store) ---------- */
+var WHOP_LINKS = {
+  store:   "https://whop.com/krexza/",
+  invoice: "https://whop.com/krexza/krexza-small-business-invoice-client-tracker-google-sheets-excel/",   /* Smart Invoice & Client Tracker */
+  reset:   "https://whop.com/krexza/krexza-2027-reset-kit-goals-budget-habit-tracker-for-google-sheets-excel/",   /* 2027 Reset Kit */
+  vault:   "https://whop.com/krexza/ai-money-toolkit-20-chatgpt-prompts-to-make-money-online/"    /* AI Prompt Vault (free) */
+};
+Array.prototype.slice.call(document.querySelectorAll("[data-buy]")).forEach(function(a){
+  var u = WHOP_LINKS[a.getAttribute("data-buy")]; if(u) a.href = u;
+});
+
 var root = document.documentElement, body = document.body;
 var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -138,7 +149,7 @@ G.from(".ftr-word", {yPercent:40, opacity:0, duration:1.4, ease:"expo.out", scro
 window.addEventListener("load", function(){ ScrollTrigger.refresh(); });
 
 /* ---------- desktop-only: image follows cursor on "worlds", magnetic buttons ---------- */
-if(fine){
+if(fine && G){
   var follow = $(".follow");
   if(follow){
     var fimg = $("img", follow), fx = G.quickTo(follow, "x", {duration:.6, ease:"power3"}), fy = G.quickTo(follow, "y", {duration:.6, ease:"power3"});
