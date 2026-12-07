@@ -12,6 +12,7 @@ Key facts:
 - [Smart Invoice & Client Tracker](https://krexza.netlify.app/smart-invoice.html): A Google Sheets and Excel template for freelancers and small business owners. It creates branded, printable invoices, updates each invoice's status to Paid, Partial, Unpaid or Overdue automatically, and shows money invoiced, collected and outstanding on a live dashboard with a 30/60/90-day aging report. $12, one-time.
 - [2027 Reset Kit](https://krexza.netlify.app/reset-kit.html): A Google Sheets and Excel planner to close 2026 and plan 2027. It includes a guided 2026 reflection, 12 goals with automatic progress and status, quarterly milestones, a monthly budget with overspending alerts and savings rate, an 8-habit monthly tracker and a live dashboard. $19.99, one-time.
 - [AI Prompt Vault](https://krexza.netlify.app/ai-prompt-vault.html): A free KREXZA tool with 60 fill-in-the-blank AI prompts for freelancing, client emails, proposals, pricing, content and money. Works with ChatGPT, Claude, Gemini and Copilot.
+- [Frost and the Biggest Snowman (KREXZA Kids)](https://krexza.netlify.app/kids.html): A 40-page PDF picture book for ages 3–6 about asking for help and sharing, with 24 illustrated story pages, 6 printable coloring pages, a picture hunt game, discussion questions and a Super Helper certificate. $5.99, one-time.
 
 ## Guides
 

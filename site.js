@@ -5,7 +5,8 @@ var WHOP_LINKS = {
   store:   "https://whop.com/krexza/",
   invoice: "https://whop.com/krexza/krexza-small-business-invoice-client-tracker-google-sheets-excel/",   /* Smart Invoice & Client Tracker */
   reset:   "https://whop.com/krexza/krexza-2027-reset-kit-goals-budget-habit-tracker-for-google-sheets-excel/",   /* 2027 Reset Kit */
-  vault:   "https://whop.com/krexza/ai-money-toolkit-20-chatgpt-prompts-to-make-money-online/"    /* AI Prompt Vault (free) */
+  vault:   "https://whop.com/krexza/ai-money-toolkit-20-chatgpt-prompts-to-make-money-online/",    /* AI Prompt Vault (free) */
+  kids:    "https://whop.com/krexza/frost-and-the-biggest-snowman-kids-picture-book-coloring-pages-ages-3-6/"    /* KREXZA Kids: Frost and the Biggest Snowman */
 };
 Array.prototype.slice.call(document.querySelectorAll("[data-buy]")).forEach(function(a){
   var u = WHOP_LINKS[a.getAttribute("data-buy")]; if(u) a.href = u;
